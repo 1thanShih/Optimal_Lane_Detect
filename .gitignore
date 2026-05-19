@@ -1,0 +1,51 @@
+# Claude-related (local agent instructions and guidance)
+CLAUDE.md
+.claude/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing and type checking cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Generated/temporary files
+*.log
+*.tmp
+
+# Project-specific outputs (generated during runs)
+reports/
+tools/debug/
+tools/video_frames/
+tools/verify_output.png
+
+# Local development
+.env
+*.local
